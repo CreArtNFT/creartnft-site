@@ -1,0 +1,16 @@
+headings, body, html {
+    font-family: Arial, sans-serif;
+    background-color: #515615;
+    margin: 0;
+    padding: 20px;
+}
+
+#MainLogo{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#MainHeadline{
+    text-align: center;
+}
